@@ -1,0 +1,11 @@
+# Ignore Maven build output
+target/
+
+# Ignore IDE files
+.idea/
+*.iml
+*.iws
+
+# Ignore OS-specific files
+.DS_Store
+Thumbs.db
